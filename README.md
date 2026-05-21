@@ -15,3 +15,7 @@ Interactive dashboard created using Power BI for sales and KPI analysis.
 
 ## Project Goal
 Transform raw business data into interactive visual dashboards to support decision making.
+
+## Dashboard Preview
+
+This project was developed during my internship at GZ OPRODIS COMPANY and focuses on sales analytics, KPI monitoring, and interactive reporting using Power BI.
